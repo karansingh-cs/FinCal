@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "FinCal Student",
+    "slug": "fincal-student",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F3F7FB"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourname.fincalstudent",
+      "buildNumber": "1"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#F3F7FB"
+      },
+      "package": "com.yourname.fincalstudent"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
